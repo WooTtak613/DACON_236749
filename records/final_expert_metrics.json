@@ -1,0 +1,173 @@
+{
+  "original_voice": {
+    "epoch": 16,
+    "dev": {
+      "files": 8000,
+      "eer": 0.0037500000000000155,
+      "auc": 0.9999402187499999,
+      "loss": 0.02518533723897709,
+      "accuracy_at_half": 0.994,
+      "by_corpus": {
+        "ASVspoof5": {
+          "files": 2400,
+          "eer": 0.0,
+          "auc": 1.0,
+          "loss": 0.009695835897299292,
+          "accuracy_at_half": 1.0
+        },
+        "CtrSVDD": {
+          "files": 800,
+          "eer": 0.012499999999999978,
+          "auc": 0.9991781249999999,
+          "loss": 0.13385881717788425,
+          "accuracy_at_half": 0.955
+        },
+        "InTheWild": {
+          "files": 2400,
+          "eer": 0.000833333333333343,
+          "auc": 0.9999986111111111,
+          "loss": 0.022634727301520514,
+          "accuracy_at_half": 0.9979166666666667
+        },
+        "KDFC": {
+          "files": 2400,
+          "eer": 0.0024999999999999736,
+          "auc": 0.9999750000000001,
+          "loss": 0.007000955205142415,
+          "accuracy_at_half": 0.9970833333333333
+        }
+      }
+    },
+    "checkpoint_sha256": "c0db336bb60063b0c1c2553b6060d6057a1fe7a92b04a192f86d5d7c309f24eb"
+  },
+  "separated_voice": {
+    "epoch": 14,
+    "dev": {
+      "files": 3200,
+      "eer": 0.030000000000000013,
+      "auc": 0.9963425781249998,
+      "loss": 0.09994548635378168,
+      "accuracy_at_half": 0.9696875,
+      "by_corpus": {
+        "ASVspoof5": {
+          "files": 960,
+          "eer": 0.010416666666666647,
+          "auc": 0.9996831597222222,
+          "loss": 0.027561544941099837,
+          "accuracy_at_half": 0.990625
+        },
+        "CtrSVDD": {
+          "files": 320,
+          "eer": 0.08125000000000002,
+          "auc": 0.97546875,
+          "loss": 0.344051622354752,
+          "accuracy_at_half": 0.915625
+        },
+        "InTheWild": {
+          "files": 960,
+          "eer": 0.018750000000000024,
+          "auc": 0.99875,
+          "loss": 0.05556121774547741,
+          "accuracy_at_half": 0.9822916666666667
+        },
+        "KDFC": {
+          "files": 960,
+          "eer": 0.04583333333333331,
+          "auc": 0.9938519965277779,
+          "loss": 0.13534498437444434,
+          "accuracy_at_half": 0.9541666666666667
+        }
+      }
+    },
+    "checkpoint_sha256": "837e45cdc7a2334709b53e2d162571f29f16ed54ce2c6052b1323e9af8e2f4a3"
+  },
+  "original_music": {
+    "epoch": 19,
+    "dev": {
+      "files": 2553,
+      "eer": 0.004706598086389013,
+      "auc": 0.9990653171837841,
+      "loss": 0.0363626266787937,
+      "by_collection": {
+        "existing": {
+          "files": 1294,
+          "eer": 0.003105552795597488,
+          "auc": 0.998545622106544,
+          "loss": 0.025867724162797815
+        },
+        "expanded": {
+          "files": 1259,
+          "eer": 0.006354349625502187,
+          "auc": 0.9995709930753235,
+          "loss": 0.047149285817553566
+        }
+      }
+    },
+    "training_checkpoint_sha256": "7f0d1dbfd7174cc31d3689a03463a6809b46163df663b271080ee722a7b7ce3f",
+    "architecture": {
+      "layers": [
+        4,
+        8,
+        12
+      ],
+      "pooling": "mean_std",
+      "temporal_bins": 96
+    }
+  },
+  "separated_music": {
+    "epoch": 11,
+    "dev": {
+      "clean": {
+        "files": 2553,
+        "eer": 0.0058689600501447,
+        "auc": 0.9996534115001015,
+        "loss": 0.03658423013875901
+      },
+      "separated": {
+        "files": 10212,
+        "eer": 0.044067206828530936,
+        "auc": 0.9919563353796803,
+        "loss": 0.12960819208127197
+      },
+      "eer": 0.024968083439337818,
+      "loss": 0.08309621111001549,
+      "criterion": "mean of clean-music EER and separated-music EER; loss tie break",
+      "separated_by_voice": {
+        "speech_0": {
+          "files": 2553,
+          "eer": 0.04779326364692216,
+          "auc": 0.9897430697662986,
+          "loss": 0.14006202196226428
+        },
+        "singing_0": {
+          "files": 2553,
+          "eer": 0.042302232546134966,
+          "auc": 0.9930891236350006,
+          "loss": 0.11903389889259496
+        },
+        "speech_1": {
+          "files": 2553,
+          "eer": 0.05209335766827056,
+          "auc": 0.9909303197340364,
+          "loss": 0.13989518987696378
+        },
+        "singing_1": {
+          "files": 2553,
+          "eer": 0.03759563445974595,
+          "auc": 0.9937743118927788,
+          "loss": 0.11944165759326483
+        }
+      }
+    },
+    "training_checkpoint_sha256": "339768aa57fc6a3b07eb50a303c74f6e73088da9a4cf00d681e67a246a489b2a",
+    "architecture": {
+      "layers": [
+        4,
+        8,
+        12
+      ],
+      "pooling": "mean_std",
+      "temporal_bins": 96
+    }
+  }
+}

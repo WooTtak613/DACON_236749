@@ -1,0 +1,16 @@
+# Versions recorded in the final inference environment.
+# Install torch/torchaudio for your CUDA platform first; see docs/RUNNING.md.
+torch==2.7.1
+torchaudio==2.7.1
+numpy==1.26.4
+scipy==1.15.3
+librosa==0.10.2.post1
+soundfile==0.12.1
+demucs==4.0.1
+transformers==4.57.6
+accelerate==1.9.0
+torchlibrosa==0.1.0
+einops==0.8.1
+omegaconf==2.3.1
+matplotlib==3.10.8
+tqdm==4.66.4

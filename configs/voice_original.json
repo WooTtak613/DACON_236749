@@ -1,0 +1,33 @@
+{
+  "seed": 42,
+  "world_size": 2,
+  "micro_batch_size": 16,
+  "global_batch_size": 32,
+  "steps_per_epoch": 1334,
+  "korean_fraction": 0.75,
+  "frontend_lr": 3e-07,
+  "backend_lr": 1e-06,
+  "weight_decay": 0.0001,
+  "train_last_ssl_layers": 4,
+  "freeze_batchnorm_statistics": true,
+  "replay_teacher_weight": 0.5,
+  "distillation_temperature": 2.0,
+  "warmup_steps": 100,
+  "max_epochs": null,
+  "min_epochs": 0,
+  "patience": null,
+  "num_workers": 6,
+  "cuda_memory_fraction": 0.95,
+  "telephone_augmentation_probability": 0.0,
+  "stop_policy": "manual user stop only; no epoch, patience or wall-clock termination",
+  "selection": {
+    "primary": "KDFC clean dev EER",
+    "non_korean_macro_max_increase": 0.005,
+    "per_non_korean_corpus_max_increase": 0.02,
+    "original_epoch_0_eligible": true
+  },
+  "input_samples": 64600,
+  "sample_rate": 16000,
+  "checkpoint_every_steps": 300,
+  "dev_revision": "three_non_korean_corpora_x5"
+}

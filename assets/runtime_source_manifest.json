@@ -1,0 +1,206 @@
+{
+  "model/audio_runtime.py": {
+    "bytes": 6125,
+    "sha256": "a3be4e038d0fe25b74ed68b4aff38085d39375a715c315931bf2af6540935ae9",
+    "source_zip_member": "model/audio_runtime.py",
+    "source_sha256": "5362d3956c6184d3373c4f9bf497bd5ee4411270c588a7c420ec08afc9f604c4"
+  },
+  "model/df_arena_1b/LICENSE.txt": {
+    "bytes": 3264,
+    "sha256": "903d5ad67a67b3a919981892948e984bdf349053d54f1563c6497f48cdaf75b4",
+    "source_zip_member": "model/df_arena_1b/LICENSE.txt",
+    "source_sha256": "903d5ad67a67b3a919981892948e984bdf349053d54f1563c6497f48cdaf75b4"
+  },
+  "model/df_arena_1b/MODIFICATIONS.txt": {
+    "bytes": 165,
+    "sha256": "d06d4b81b25ca679ee7f75b277ab6816d36ab647f95746d0655446907ff13267",
+    "source_zip_member": "model/df_arena_1b/MODIFICATIONS.txt",
+    "source_sha256": "d06d4b81b25ca679ee7f75b277ab6816d36ab647f95746d0655446907ff13267"
+  },
+  "model/df_arena_1b/__init__.py": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source_zip_member": "model/df_arena_1b/__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "model/df_arena_1b/backbone.py": {
+    "bytes": 2344,
+    "sha256": "397df32fb0b1a1296b292ec698e7edca44f98c5f2afe3655bf182ad01fa5a11c",
+    "source_zip_member": "model/df_arena_1b/backbone.py",
+    "source_sha256": "397df32fb0b1a1296b292ec698e7edca44f98c5f2afe3655bf182ad01fa5a11c"
+  },
+  "model/df_arena_1b/config.json": {
+    "bytes": 168,
+    "sha256": "b769d71d2f45e9f4fe51bf56c7e1e6f5c5fa29ee91f1e4c12d93b5b947d872a5",
+    "source_zip_member": "model/df_arena_1b/config.json",
+    "source_sha256": "b769d71d2f45e9f4fe51bf56c7e1e6f5c5fa29ee91f1e4c12d93b5b947d872a5"
+  },
+  "model/df_arena_1b/configuration_antispoofing.py": {
+    "bytes": 325,
+    "sha256": "dd4a40789c2383896ce743effdd48cb6cdbd2f01c4bcdd7d4b71d7fb92869cf7",
+    "source_zip_member": "model/df_arena_1b/configuration_antispoofing.py",
+    "source_sha256": "dd4a40789c2383896ce743effdd48cb6cdbd2f01c4bcdd7d4b71d7fb92869cf7"
+  },
+  "model/df_arena_1b/conformer.py": {
+    "bytes": 8741,
+    "sha256": "84651dc9e81aaf4a32b400a621aa37e8f22e656a8207c5f4120cbb6e682c5540",
+    "source_zip_member": "model/df_arena_1b/conformer.py",
+    "source_sha256": "84651dc9e81aaf4a32b400a621aa37e8f22e656a8207c5f4120cbb6e682c5540"
+  },
+  "model/df_arena_1b/facebook/wav2vec2-xls-r-1b/config.json": {
+    "bytes": 1570,
+    "sha256": "36668778db09d5c64090b62d6afb66ba63057304fe456a45388066ff7dabb997",
+    "source_zip_member": "model/df_arena_1b/facebook/wav2vec2-xls-r-1b/config.json",
+    "source_sha256": "36668778db09d5c64090b62d6afb66ba63057304fe456a45388066ff7dabb997"
+  },
+  "model/df_arena_1b/feature_extraction_antispoofing.py": {
+    "bytes": 1046,
+    "sha256": "f549bce974e527a5bf57fd5544ba793d35d99c5db8047600d1c905308a8aacf7",
+    "source_zip_member": "model/df_arena_1b/feature_extraction_antispoofing.py",
+    "source_sha256": "f549bce974e527a5bf57fd5544ba793d35d99c5db8047600d1c905308a8aacf7"
+  },
+  "model/df_arena_1b/modeling_antispoofing.py": {
+    "bytes": 822,
+    "sha256": "a7925c0ba67ef090552e0c337be6e6b3efffd53c3193e2310b30675af968c624",
+    "source_zip_member": "model/df_arena_1b/modeling_antispoofing.py",
+    "source_sha256": "a7925c0ba67ef090552e0c337be6e6b3efffd53c3193e2310b30675af968c624"
+  },
+  "model/df_arena_separated/config.json": {
+    "bytes": 168,
+    "sha256": "b769d71d2f45e9f4fe51bf56c7e1e6f5c5fa29ee91f1e4c12d93b5b947d872a5",
+    "source_zip_member": "model/df_arena_separated/config.json",
+    "source_sha256": "b769d71d2f45e9f4fe51bf56c7e1e6f5c5fa29ee91f1e4c12d93b5b947d872a5"
+  },
+  "model/finetuned_music_runtime.py": {
+    "bytes": 3032,
+    "sha256": "28766ef41013e08cd50fc48cc6c09261607258b995c9b591d190840abfca9717",
+    "source_zip_member": "model/finetuned_music_runtime.py",
+    "source_sha256": "58930d772d237c2bacddf83cc0c8ab0d38f02b4d1340ad8f83b2545f40c107fd"
+  },
+  "model/original_music/selected.json": {
+    "bytes": 289,
+    "sha256": "aecbc85ce524187e31973cacf152f7dfa3e5a55a709438e6bf961d651565c046",
+    "source_zip_member": "model/frozen_music/selected.json",
+    "source_sha256": "aecbc85ce524187e31973cacf152f7dfa3e5a55a709438e6bf961d651565c046"
+  },
+  "model/music_features.py": {
+    "bytes": 4509,
+    "sha256": "f2cc6c864dc5a3fb5577ef9769a31cd516402bcde9f6a0413ed698361a3da14a",
+    "source_zip_member": "model/frozen_music_model.py",
+    "source_sha256": "b1f9bd0b7ec2e34902d65974b63b14336028a56408072163b1b98dc7483caae1"
+  },
+  "model/music_architecture.py": {
+    "bytes": 1528,
+    "sha256": "637eea6f879d4befafc228bea0c68ca80f423ff0a17542bfe1439520465fe719",
+    "source_zip_member": "model/frozen_music_v2_1.py",
+    "source_sha256": "c584bf8646648579811f0a5e24012c51ded87cb81d825cf6b559ba4c540b7114"
+  },
+  "model/htdemucs/LICENSE": {
+    "bytes": 1087,
+    "sha256": "cf9b17822d1fcd4ff32ccbe14183386fb3adf6f2ff92dc184130823f7fc28173",
+    "source_zip_member": "model/htdemucs/LICENSE",
+    "source_sha256": "cf9b17822d1fcd4ff32ccbe14183386fb3adf6f2ff92dc184130823f7fc28173"
+  },
+  "model/htdemucs/htdemucs.yaml": {
+    "bytes": 21,
+    "sha256": "239c445d0b14454d541ad8bd9bb271c9e536d267e8a4625208744cbb2e7bb66c",
+    "source_zip_member": "model/htdemucs/htdemucs.yaml",
+    "source_sha256": "239c445d0b14454d541ad8bd9bb271c9e536d267e8a4625208744cbb2e7bb66c"
+  },
+  "model/music_assets/AASIST_LICENSE": {
+    "bytes": 1064,
+    "sha256": "da2e79b8592d166ef505224300968b80ebe1e4c217c43b94a5ec627d81cd4142",
+    "source_zip_member": "model/music_assets/AASIST_LICENSE",
+    "source_sha256": "da2e79b8592d166ef505224300968b80ebe1e4c217c43b94a5ec627d81cd4142"
+  },
+  "model/music_assets/AASIST_SSL.py": {
+    "bytes": 18955,
+    "sha256": "3444fcd5a33582473024d9a02af456d00ceef08f83535eaefc79c53d989ba104",
+    "source_zip_member": "model/music_assets/AASIST_SSL.py",
+    "source_sha256": "3444fcd5a33582473024d9a02af456d00ceef08f83535eaefc79c53d989ba104"
+  },
+  "model/music_assets/beats/BEATs.py": {
+    "bytes": 6798,
+    "sha256": "27f289db7c56ce26f2ceb50d3719854b91b2dec1c2830d8b1dd8de1bbee19eeb",
+    "source_zip_member": "model/music_assets/beats/BEATs.py",
+    "source_sha256": "27f289db7c56ce26f2ceb50d3719854b91b2dec1c2830d8b1dd8de1bbee19eeb"
+  },
+  "model/music_assets/beats/LICENSE": {
+    "bytes": 1083,
+    "sha256": "b5cb7ff7859e7d282d98fc43ab081b0dda5dc659dc3385cf65740c759a7e6a6c",
+    "source_zip_member": "model/music_assets/beats/LICENSE",
+    "source_sha256": "904dc4d8749877f1dba1cda48200d2462dccbeb7c134d5e4ef6fa75e0198c8fe"
+  },
+  "model/music_assets/beats/backbone.py": {
+    "bytes": 30743,
+    "sha256": "31c0378379a7e0f1d1069f9da444fb86890fe1ea078959a2dcd39640cdcadbaa",
+    "source_zip_member": "model/music_assets/beats/backbone.py",
+    "source_sha256": "31c0378379a7e0f1d1069f9da444fb86890fe1ea078959a2dcd39640cdcadbaa"
+  },
+  "model/music_assets/beats/modules.py": {
+    "bytes": 7387,
+    "sha256": "edeb6b6cd6a784da749f932c3e0783c0bce556fc768d0d23a4d53d4b819eb424",
+    "source_zip_member": "model/music_assets/beats/modules.py",
+    "source_sha256": "edeb6b6cd6a784da749f932c3e0783c0bce556fc768d0d23a4d53d4b819eb424"
+  },
+  "model/music_finetune_model.py": {
+    "bytes": 4292,
+    "sha256": "ec901a6de877923c22b59b9eca6ea82df407e03724fc3505c6a8f9fe40cb80ed",
+    "source_zip_member": "model/music_finetune_model.py",
+    "source_sha256": "1fc10abb52c1c2cce0bd959302987353797ca231d5967f6bd2b64f6f04fd64d0"
+  },
+  "model/panns_impl/LICENSE.MIT": {
+    "bytes": 1099,
+    "sha256": "ebf680a8816f15b367981f48d461369a9848a29c9ce644c249bbcbaa4831a01f",
+    "source_zip_member": "model/panns_impl/LICENSE.MIT",
+    "source_sha256": "ebf680a8816f15b367981f48d461369a9848a29c9ce644c249bbcbaa4831a01f"
+  },
+  "model/panns_impl/__init__.py": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source_zip_member": "model/panns_impl/__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "model/panns_impl/models.py": {
+    "bytes": 10148,
+    "sha256": "91f99e879bd42d93850f819914086dd1167f1067f26550a0561f25c4eefa157f",
+    "source_zip_member": "model/panns_impl/models.py",
+    "source_sha256": "91f99e879bd42d93850f819914086dd1167f1067f26550a0561f25c4eefa157f"
+  },
+  "model/panns_impl/pytorch_utils.py": {
+    "bytes": 2657,
+    "sha256": "8a97dcec4d8dfa1f3ceb93de909c8ffe78828350ab011f18c2518659e687a5eb",
+    "source_zip_member": "model/panns_impl/pytorch_utils.py",
+    "source_sha256": "8a97dcec4d8dfa1f3ceb93de909c8ffe78828350ab011f18c2518659e687a5eb"
+  },
+  "model/panns_for_presence.py": {
+    "bytes": 4302,
+    "sha256": "e4cf8f9d4486c5441675f33d466438b33fe0b88b9df6a283e5679dbd81de9669",
+    "source_zip_member": "model/panns_task_v3.py",
+    "source_sha256": "c8ca5ec120304c63ba75ca385374521858a910e787bd0aa71a67886e2c80dc9e"
+  },
+  "model/panns_for_routing.py": {
+    "bytes": 10971,
+    "sha256": "0990b4f8ab440f633aed15bd5d66c0d6cfe054228ecdd490edc405e4b3fd722c",
+    "source_zip_member": "model/presence_policy.py",
+    "source_sha256": "8a556fd708e4eb9f8d218032042b00c1b14a27049803c7f9c38bcbeab06f96c6"
+  },
+  "model/separated_music/selected.json": {
+    "bytes": 289,
+    "sha256": "aecbc85ce524187e31973cacf152f7dfa3e5a55a709438e6bf961d651565c046",
+    "source_zip_member": "model/separated_music/selected.json",
+    "source_sha256": "aecbc85ce524187e31973cacf152f7dfa3e5a55a709438e6bf961d651565c046"
+  },
+  "model/silence_fallback.py": {
+    "bytes": 1187,
+    "sha256": "e7bab3c787d14e8254a13eff767eff4f9fda56cd001fc9ee458328056e929cd3",
+    "source_zip_member": "model/silence_fallback.py",
+    "source_sha256": "e7bab3c787d14e8254a13eff767eff4f9fda56cd001fc9ee458328056e929cd3"
+  },
+  "script.py": {
+    "bytes": 9167,
+    "sha256": "4c1257841a580e7087fea316254a08373c79d0d60fe329eb69edd4ef2354746c",
+    "source_zip_member": "script.py",
+    "source_sha256": "2e5428087e77033ce87254c623a43efb0d379d0fe47f4642ab463b5a352e6a03"
+  }
+}

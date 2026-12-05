@@ -1,0 +1,36 @@
+{
+  "deployment_asset_sha256": "3350f65462a8366cab7395d4f8e44ee26ebbaee4b219caba550208b0484fc7be",
+  "training_policy_sha256": "4ea4c58873681369069660f84650f1f38fd388e2317036f08bb38b9aabc4895c",
+  "deployment_export_matches_training_parameters": true,
+  "development": {
+    "role": "development selection; not held-out test",
+    "voice": {
+      "n": 20545,
+      "auc": 0.986210760591998,
+      "fpr": 0.04937331209750017,
+      "recall": 0.9426605504587156
+    },
+    "music": {
+      "n": 30019,
+      "auc": 0.9860055082585676,
+      "fpr": 0.12660345789180144,
+      "recall": 0.9744386571541122
+    }
+  },
+  "external_partition": {
+    "role": "singer/instrument-disjoint partition excluded from this fit and selection; narrow-domain evaluation; NSynth instruments previously seen in corpus regressions",
+    "voice": {
+      "n": 1505,
+      "auc": 0.9975628415300546,
+      "fpr": 0.013114754098360656,
+      "recall": 0.9783333333333334
+    },
+    "music": {
+      "n": 1505,
+      "auc": 0.9900384615384615,
+      "fpr": 0.0475,
+      "recall": 0.9565610859728507
+    }
+  },
+  "official_competition_result": false
+}

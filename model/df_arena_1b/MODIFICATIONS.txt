@@ -1,0 +1,2 @@
+The two detector checkpoints have been fine-tuned. Architecture source is unchanged.
+Both derivatives remain subject to the accompanying non-commercial LICENSE.txt.

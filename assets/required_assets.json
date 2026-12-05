@@ -1,0 +1,47 @@
+{
+  "model/df_arena_1b/pytorch_model.bin": {
+    "bytes": 4591788939,
+    "sha256": "c0db336bb60063b0c1c2553b6060d6057a1fe7a92b04a192f86d5d7c309f24eb",
+    "source_zip_member": "model/df_arena_1b/pytorch_model.bin"
+  },
+  "model/df_arena_separated/pytorch_model.bin": {
+    "bytes": 4591788939,
+    "sha256": "837e45cdc7a2334709b53e2d162571f29f16ed54ce2c6052b1323e9af8e2f4a3",
+    "source_zip_member": "model/df_arena_separated/pytorch_model.bin"
+  },
+  "model/original_music/assets/beats/weights.pt": {
+    "bytes": 361494475,
+    "sha256": "c161ae3e50d316a1ea3388a522a5d132cfa0b65b7acf70995ca515b942d4d7f7",
+    "source_zip_member": "model/frozen_music/assets/beats/weights.pt"
+  },
+  "model/original_music/head.pt": {
+    "bytes": 2061147,
+    "sha256": "cca8fa2afdc24f7cfdfabf8fdff20755494a54a8ff9130daaf18ede4e176d260",
+    "source_zip_member": "model/frozen_music/head.pt"
+  },
+  "model/htdemucs/955717e8-8726e21a.th": {
+    "bytes": 84141911,
+    "sha256": "8726e21a993978c7ba086d3872e7608d7d5bfca646ca4aca459ffda844faa8b4",
+    "source_zip_member": "model/htdemucs/955717e8-8726e21a.th"
+  },
+  "model/panns/Cnn14_mAP=0.431.pth": {
+    "bytes": 327428481,
+    "sha256": "0dc499e40e9761ef5ea061ffc77697697f277f6a960894903df3ada000e34b31",
+    "source_zip_member": "model/panns/Cnn14_mAP=0.431.pth"
+  },
+  "model/panns/policy_for_presence.json": {
+    "bytes": 7228359,
+    "sha256": "3350f65462a8366cab7395d4f8e44ee26ebbaee4b219caba550208b0484fc7be",
+    "source_zip_member": "model/panns/presence_policy_v3.json"
+  },
+  "model/separated_music/assets/beats/weights.pt": {
+    "bytes": 361494475,
+    "sha256": "2d151f77f2291c9874aaf7946a6a3363c51db82cb776c99b3b8fdeef8092e9ab",
+    "source_zip_member": "model/separated_music/assets/beats/weights.pt"
+  },
+  "model/separated_music/head.pt": {
+    "bytes": 2061147,
+    "sha256": "0c3a798d1b6a6d8b4a1026756e996c5eaa85e03125986803e10062fbdbe3f6f2",
+    "source_zip_member": "model/separated_music/head.pt"
+  }
+}

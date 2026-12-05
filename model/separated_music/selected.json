@@ -1,0 +1,17 @@
+{
+  "kind": "beats",
+  "format": "music_ssl_full_finetune_v1",
+  "architecture": {
+    "version": "v2_1",
+    "layers": [
+      4,
+      8,
+      12
+    ],
+    "pooling": "mean_std",
+    "temporal_bins": 96
+  },
+  "dropout": 0.5,
+  "encoder_finetuned": true,
+  "inference_batch_size": 8
+}

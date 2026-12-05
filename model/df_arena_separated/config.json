@@ -1,0 +1,12 @@
+{
+  "model_type": "antispoofing",
+  "num_labels": 2,
+  "id2label": {
+    "1": "bonafide",
+    "0": "spoof"
+  },
+  "label2id": {
+    "bonafide": 1,
+    "spoof": 0
+  }
+}

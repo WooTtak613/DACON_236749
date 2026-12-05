@@ -1,0 +1,125 @@
+{
+  "repository": "WooTtak613/DACON_236749",
+  "tag": "final-model",
+  "assets": {
+    "model/df_arena_1b/pytorch_model.bin": {
+      "bytes": 4591788939,
+      "sha256": "c0db336bb60063b0c1c2553b6060d6057a1fe7a92b04a192f86d5d7c309f24eb",
+      "parts": [
+        {
+          "name": "voice-original.bin.part01",
+          "bytes": 1879048192,
+          "sha256": "170c0458a981d48b7aa32e652f2fafa03363f9c21ca25cd009e774f10caa9c04"
+        },
+        {
+          "name": "voice-original.bin.part02",
+          "bytes": 1879048192,
+          "sha256": "ec497bdbb5c39e4396f860ae7d6360b0ca582ea68dcf44ed4c294c83c1483727"
+        },
+        {
+          "name": "voice-original.bin.part03",
+          "bytes": 833692555,
+          "sha256": "d634e6bebbfffb9aeb2634869e96e053329bb8dbebbedb9a6b607a8071b988c8"
+        }
+      ]
+    },
+    "model/df_arena_separated/pytorch_model.bin": {
+      "bytes": 4591788939,
+      "sha256": "837e45cdc7a2334709b53e2d162571f29f16ed54ce2c6052b1323e9af8e2f4a3",
+      "parts": [
+        {
+          "name": "voice-separated.bin.part01",
+          "bytes": 1879048192,
+          "sha256": "6520443a5e0da6fe95df58735f2c3e07235955649ada824f02db73fa8cb6739d"
+        },
+        {
+          "name": "voice-separated.bin.part02",
+          "bytes": 1879048192,
+          "sha256": "9ce03cf91e472d1ec01e8f7d26a3c0a63ddd08b239c8effc5c604cd49b6679a1"
+        },
+        {
+          "name": "voice-separated.bin.part03",
+          "bytes": 833692555,
+          "sha256": "e4132b6ff9323e562763d5d6a8f8bbd8e0110ed8e27456636e8ed497eb4ac158"
+        }
+      ]
+    },
+    "model/original_music/assets/beats/weights.pt": {
+      "bytes": 361494475,
+      "sha256": "c161ae3e50d316a1ea3388a522a5d132cfa0b65b7acf70995ca515b942d4d7f7",
+      "parts": [
+        {
+          "name": "music-original-beats.pt",
+          "bytes": 361494475,
+          "sha256": "c161ae3e50d316a1ea3388a522a5d132cfa0b65b7acf70995ca515b942d4d7f7"
+        }
+      ]
+    },
+    "model/original_music/head.pt": {
+      "bytes": 2061147,
+      "sha256": "cca8fa2afdc24f7cfdfabf8fdff20755494a54a8ff9130daaf18ede4e176d260",
+      "parts": [
+        {
+          "name": "music-original-head.pt",
+          "bytes": 2061147,
+          "sha256": "cca8fa2afdc24f7cfdfabf8fdff20755494a54a8ff9130daaf18ede4e176d260"
+        }
+      ]
+    },
+    "model/htdemucs/955717e8-8726e21a.th": {
+      "bytes": 84141911,
+      "sha256": "8726e21a993978c7ba086d3872e7608d7d5bfca646ca4aca459ffda844faa8b4",
+      "parts": [
+        {
+          "name": "htdemucs.th",
+          "bytes": 84141911,
+          "sha256": "8726e21a993978c7ba086d3872e7608d7d5bfca646ca4aca459ffda844faa8b4"
+        }
+      ]
+    },
+    "model/panns/Cnn14_mAP=0.431.pth": {
+      "bytes": 327428481,
+      "sha256": "0dc499e40e9761ef5ea061ffc77697697f277f6a960894903df3ada000e34b31",
+      "parts": [
+        {
+          "name": "panns-for-presence-and-routing.pth",
+          "bytes": 327428481,
+          "sha256": "0dc499e40e9761ef5ea061ffc77697697f277f6a960894903df3ada000e34b31"
+        }
+      ]
+    },
+    "model/panns/policy_for_presence.json": {
+      "bytes": 7228359,
+      "sha256": "3350f65462a8366cab7395d4f8e44ee26ebbaee4b219caba550208b0484fc7be",
+      "parts": [
+        {
+          "name": "policy-for-presence.json",
+          "bytes": 7228359,
+          "sha256": "3350f65462a8366cab7395d4f8e44ee26ebbaee4b219caba550208b0484fc7be"
+        }
+      ]
+    },
+    "model/separated_music/assets/beats/weights.pt": {
+      "bytes": 361494475,
+      "sha256": "2d151f77f2291c9874aaf7946a6a3363c51db82cb776c99b3b8fdeef8092e9ab",
+      "parts": [
+        {
+          "name": "music-separated-beats.pt",
+          "bytes": 361494475,
+          "sha256": "2d151f77f2291c9874aaf7946a6a3363c51db82cb776c99b3b8fdeef8092e9ab"
+        }
+      ]
+    },
+    "model/separated_music/head.pt": {
+      "bytes": 2061147,
+      "sha256": "0c3a798d1b6a6d8b4a1026756e996c5eaa85e03125986803e10062fbdbe3f6f2",
+      "parts": [
+        {
+          "name": "music-separated-head.pt",
+          "bytes": 2061147,
+          "sha256": "0c3a798d1b6a6d8b4a1026756e996c5eaa85e03125986803e10062fbdbe3f6f2"
+        }
+      ]
+    }
+  }
+}

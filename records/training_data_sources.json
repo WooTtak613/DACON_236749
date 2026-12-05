@@ -1,0 +1,387 @@
+{
+  "scope": "Final original/separated music experts; source-level summary only",
+  "evidence": "Preserved final music train/dev manifests; no audio or per-file identifiers distributed",
+  "train_files": 48494,
+  "dev_files": 2553,
+  "sources": [
+    {
+      "source": "AIME",
+      "train_files": 3659,
+      "dev_files": 191,
+      "source_urls": [
+        "https://huggingface.co/datasets/disco-eth/AIME"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "source": "BachViolin_CC",
+      "train_files": 13,
+      "dev_files": 0,
+      "source_urls": [
+        "https://musopen.org/music/13574-violin-partita-no-1-bwv-1002/",
+        "https://musopen.org/music/3787-violin-partita-no-3-bwv-1006/"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by-nc/3.0/",
+        "https://creativecommons.org/licenses/by/3.0/"
+      ]
+    },
+    {
+      "source": "BRID",
+      "train_files": 240,
+      "dev_files": 0,
+      "source_urls": [
+        "https://zenodo.org/records/14051323"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      ]
+    },
+    {
+      "source": "Candombe",
+      "train_files": 12,
+      "dev_files": 0,
+      "source_urls": [
+        "https://zenodo.org/records/6533068"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "source": "CCOM_HuQin_excerpts",
+      "train_files": 23,
+      "dev_files": 1,
+      "source_urls": [
+        "https://zenodo.org/records/11387046"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      ]
+    },
+    {
+      "source": "Echoes",
+      "train_files": 655,
+      "dev_files": 46,
+      "source_urls": [
+        "https://huggingface.co/datasets/Octavian97/Echoes"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ]
+    },
+    {
+      "source": "FMA_full",
+      "train_files": 3503,
+      "dev_files": 189,
+      "source_urls": [
+        "https://github.com/mdeff/fma"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.0/de/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.0/fr/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.0/uk/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.5/ca/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.5/it/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.5/mx/",
+        "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "https://creativecommons.org/licenses/by-nc-sa/3.0/br/",
+        "https://creativecommons.org/licenses/by-nc-sa/3.0/de/",
+        "https://creativecommons.org/licenses/by-nc-sa/3.0/it/",
+        "https://creativecommons.org/licenses/by-nc-sa/3.0/nl/",
+        "https://creativecommons.org/licenses/by-nc-sa/3.0/nz/",
+        "https://creativecommons.org/licenses/by-nc-sa/3.0/ro/",
+        "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+        "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "https://creativecommons.org/licenses/by-nc/2.0/cl/",
+        "https://creativecommons.org/licenses/by-nc/2.5/",
+        "https://creativecommons.org/licenses/by-nc/2.5/ch/",
+        "https://creativecommons.org/licenses/by-nc/3.0/",
+        "https://creativecommons.org/licenses/by-nc/3.0/de/",
+        "https://creativecommons.org/licenses/by-nc/3.0/us/",
+        "https://creativecommons.org/licenses/by-nc/4.0/",
+        "https://creativecommons.org/licenses/by-sa/2.0/uk/",
+        "https://creativecommons.org/licenses/by-sa/3.0/",
+        "https://creativecommons.org/licenses/by-sa/3.0/nl/",
+        "https://creativecommons.org/licenses/by-sa/3.0/ro/",
+        "https://creativecommons.org/licenses/by-sa/3.0/us/",
+        "https://creativecommons.org/licenses/by-sa/4.0/",
+        "https://creativecommons.org/licenses/by/3.0/",
+        "https://creativecommons.org/licenses/by/3.0/nl/",
+        "https://creativecommons.org/licenses/by/3.0/us/",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ]
+    },
+    {
+      "source": "fma",
+      "train_files": 6078,
+      "dev_files": 325,
+      "source_urls": [
+        "https://github.com/mdeff/fma"
+      ],
+      "recorded_license_variants": [
+        "Attribution",
+        "Attribution 1.0 Finland",
+        "Attribution 2.0 France",
+        "Attribution 2.0 UK: England",
+        "Attribution 3.0 International",
+        "Attribution 3.0 Netherlands",
+        "Attribution 3.0 United States",
+        "Attribution-NonCommercial",
+        "Attribution-NonCommercial 2.5",
+        "Attribution-NonCommercial 3.0 International",
+        "Attribution-Noncommercial 2.0 UK: England",
+        "Attribution-Noncommercial 2.1 Japan",
+        "Attribution-Noncommercial 2.5 Switzerland",
+        "Attribution-Noncommercial 3.0 Germany",
+        "Attribution-Noncommercial 3.0 United States",
+        "CC0 1.0 Universal",
+        "Creative Commons Attribution",
+        "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "https://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+      ]
+    },
+    {
+      "source": "fakemusiccaps",
+      "train_files": 7778,
+      "dev_files": 396,
+      "source_urls": [
+        "https://zenodo.org/records/15063698"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by-nc/4.0/"
+      ]
+    },
+    {
+      "source": "FourWayTabla",
+      "train_files": 60,
+      "dev_files": 0,
+      "source_urls": [
+        "https://zenodo.org/records/7110248"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "source": "GuitarSet",
+      "train_files": 330,
+      "dev_files": 0,
+      "source_urls": [
+        "https://zenodo.org/records/3371780"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "source": "GuitarTECHS_music",
+      "train_files": 11,
+      "dev_files": 0,
+      "source_urls": [
+        "https://zenodo.org/records/14963133"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "source": "HAIM",
+      "train_files": 839,
+      "dev_files": 47,
+      "source_urls": [
+        "https://huggingface.co/datasets/mippia/HAIM"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by-nc/4.0/"
+      ]
+    },
+    {
+      "source": "Incompetech",
+      "train_files": 60,
+      "dev_files": 0,
+      "source_urls": [
+        "https://incompetech.com/music/royalty-free/"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "source": "JamendoMaxCaps",
+      "train_files": 11520,
+      "dev_files": 626,
+      "source_urls": [
+        "https://huggingface.co/datasets/amaai-lab/JamendoMaxCaps"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by-nc-sa/2.0/at/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.0/be/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.0/cl/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.0/de/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.0/fr/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.5/ar/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.5/br/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.5/ca/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.5/cn/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.5/es/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.5/hr/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.5/il/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.5/it/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.5/pl/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.5/se/",
+        "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "https://creativecommons.org/licenses/by-nc-sa/3.0/nl/",
+        "https://creativecommons.org/licenses/by-nc/2.0/de/",
+        "https://creativecommons.org/licenses/by-nc/3.0/",
+        "https://creativecommons.org/licenses/by-sa/2.0/be/",
+        "https://creativecommons.org/licenses/by-sa/2.0/de/",
+        "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+        "https://creativecommons.org/licenses/by-sa/2.0/uk/",
+        "https://creativecommons.org/licenses/by-sa/2.5/ar/",
+        "https://creativecommons.org/licenses/by-sa/2.5/bg/",
+        "https://creativecommons.org/licenses/by-sa/2.5/ca/",
+        "https://creativecommons.org/licenses/by-sa/2.5/co/",
+        "https://creativecommons.org/licenses/by-sa/2.5/es/",
+        "https://creativecommons.org/licenses/by-sa/2.5/it/",
+        "https://creativecommons.org/licenses/by-sa/2.5/se/",
+        "https://creativecommons.org/licenses/by-sa/3.0/",
+        "https://creativecommons.org/licenses/by-sa/3.0/nl/",
+        "https://creativecommons.org/licenses/by/2.0/be/",
+        "https://creativecommons.org/licenses/by/2.0/de/",
+        "https://creativecommons.org/licenses/by/2.0/fr/",
+        "https://creativecommons.org/licenses/by/2.5/ar/",
+        "https://creativecommons.org/licenses/by/2.5/co/",
+        "https://creativecommons.org/licenses/by/2.5/it/",
+        "https://creativecommons.org/licenses/by/2.5/pl/",
+        "https://creativecommons.org/licenses/by/3.0/"
+      ]
+    },
+    {
+      "source": "MAESTRO",
+      "train_files": 889,
+      "dev_files": 46,
+      "source_urls": [
+        "https://magenta.tensorflow.org/datasets/maestro"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      ]
+    },
+    {
+      "source": "MinimaxMusic3",
+      "train_files": 82,
+      "dev_files": 5,
+      "source_urls": [
+        "https://huggingface.co/datasets/AngelSoftware/minimax-music-3-dataset"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "source": "mshoxxDB",
+      "train_files": 10,
+      "dev_files": 0,
+      "source_urls": [
+        "https://doi.org/10.5281/zenodo.13284494"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      ]
+    },
+    {
+      "source": "MTG",
+      "train_files": 539,
+      "dev_files": 40,
+      "source_urls": [
+        "https://github.com/MTG/mtg-jamendo-dataset"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by-nc-sa/2.0/at/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.0/de/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.0/fr/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.5/",
+        "https://creativecommons.org/licenses/by-nc-sa/2.5/it/",
+        "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "https://creativecommons.org/licenses/by-nc/2.0/de/",
+        "https://creativecommons.org/licenses/by-nc/2.0/fr/",
+        "https://creativecommons.org/licenses/by-nc/2.5/",
+        "https://creativecommons.org/licenses/by-nc/3.0/",
+        "https://creativecommons.org/licenses/by-sa/2.0/at/",
+        "https://creativecommons.org/licenses/by-sa/2.0/be/",
+        "https://creativecommons.org/licenses/by-sa/2.0/de/",
+        "https://creativecommons.org/licenses/by-sa/2.0/uk/",
+        "https://creativecommons.org/licenses/by-sa/2.5/",
+        "https://creativecommons.org/licenses/by-sa/2.5/it/",
+        "https://creativecommons.org/licenses/by-sa/2.5/se/",
+        "https://creativecommons.org/licenses/by-sa/3.0/",
+        "https://creativecommons.org/licenses/by/2.0/de/",
+        "https://creativecommons.org/licenses/by/3.0/"
+      ]
+    },
+    {
+      "source": "MUSAN",
+      "train_files": 6,
+      "dev_files": 0,
+      "source_urls": [
+        "https://www.openslr.org/17/"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by-sa/3.0/",
+        "https://creativecommons.org/licenses/by/3.0/"
+      ]
+    },
+    {
+      "source": "MuseBench_text_only",
+      "train_files": 6439,
+      "dev_files": 327,
+      "source_urls": [
+        "https://huggingface.co/datasets/Anonymousv22222/MuseBench-part1",
+        "https://huggingface.co/datasets/Anonymousv22222/MuseBench-part2",
+        "https://huggingface.co/datasets/Anonymousv22222/MuseBench-part3",
+        "https://huggingface.co/datasets/Anonymousv22222/MuseBench-part4"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by-sa/3.0/"
+      ]
+    },
+    {
+      "source": "MusicArena",
+      "train_files": 5428,
+      "dev_files": 300,
+      "source_urls": [
+        "https://huggingface.co/datasets/music-arena/music-arena-dataset"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "source": "MusicNet",
+      "train_files": 114,
+      "dev_files": 3,
+      "source_urls": [
+        "https://zenodo.org/records/5120004"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "source": "SunoCurated",
+      "train_files": 206,
+      "dev_files": 11,
+      "source_urls": [
+        "https://huggingface.co/datasets/Kukedlc/suno-ai-music-dataset"
+      ],
+      "recorded_license_variants": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    }
+  ]
+}
